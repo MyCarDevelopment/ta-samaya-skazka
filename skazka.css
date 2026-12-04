@@ -64,3 +64,7 @@ dialog{color:#fff0d2}.photo-frame{border-color:#f1dfba}.photo-note{background:#f
 @media(max-width:1050px){.header.wrap,.hero.wrap{padding-inline:28px}}
 @media(max-width:760px){.header.wrap,.hero.wrap{padding-inline:20px}.hero:after{right:8px}}
 
+/* Keep both performers fully framed in the adults section. */
+.adults-photo img{aspect-ratio:1280/853;height:auto;object-position:center}
+
+
